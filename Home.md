@@ -6,4 +6,4 @@ We might have come across multiple scenarios where we wanted to get a systemic v
 
 We have written a prototype agent and client. You can find here: https://github.com/ParamIBM/JVMTI-GCAgent
 
-_![](/home/parselva/Work/Development/JVMTIAgent-MonitorPauseTime/Flow chart.jpg)_
+![](https://goo.gl/photos/SUVaoBgpSkJgUoEj6)
